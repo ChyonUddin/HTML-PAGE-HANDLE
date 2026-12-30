@@ -1,0 +1,80 @@
+body{
+    background-color: rgb(170, 173, 163);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+a{
+    text-decoration: none;
+}
+h3, p{
+    color: rgb(48, 15, 10);
+    font-size: 19px;
+    text-align: justify;
+    text-transform: lowercase;
+    letter-spacing: 5px;
+    text-shadow: 3px 3px 4px black;
+}
+section{
+    border: 2px solid red;
+    padding: ;
+    
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.left, .right{
+    border: 3px solid black;
+    width: 33%;
+    height: 33%;
+    row-gap: 60px;
+}
+.left:hover,
+.right:hover{
+    color: #04AA6D;
+    font-size: 20px;
+    padding: 10px;
+    background-color: burlywood;
+    border-color: seagreen;
+    border-width: 9px;
+    border-style: dotted;
+}
+.left{
+    background-color: rgb(94, 101, 139);
+    padding: 30px;
+
+}
+
+.right{
+    padding: 30px;
+
+    text-align: center;
+    font-size: large;
+    background-color: rgb(177, 137, 137);
+}
+table, th, tr{
+    background-color: tan;
+    border: 1px solid;
+    border-collapse: collapse;
+
+}
+table{
+    table-layout: auto;
+    width: 95%;
+    
+}
+th{
+    background-color: #04AA6D;
+    color: white;
+}
+
+td:hover {
+    background-color: coral;
+}
+
+th, td {
+    padding: 20px;
+    text-align: center;
+}
