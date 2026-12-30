@@ -1,0 +1,34 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(196, 194, 194);
+    
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.container:hover{
+    /* color: white; */
+}
+h1{
+    font-size: 30px;
+    color: rgb(139, 29, 29);
+    margin-bottom: 10px;
+}
+.box1, .box2, .box3, .box4{
+    border: 3px solid tomato;
+    padding: 20px 15px;
+    text-align: justify;
+    border-radius: 5px 15px 3px 0px;
+    margin: 10px 5px;
+}
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover{
+    color: white;
+}
